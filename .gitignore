@@ -1,0 +1,47 @@
+### Dependencies ###
+node_modules/
+npm-debug.log
+yarn-error.log
+
+### Security ###
+adm/config.js
+.env
+.env.local
+
+### Python ###
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+### IDE ###
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+### OS ###
+.DS_Store
+Thumbs.db
+.Thumbs.db
+*.lock
+
+### Temporary ###
+*.tmp
+*.temp
+.~*
+
+### Project specific ###
+.vscode/
+.venv/
+gitnkovld/
+doc/
+create_fon.py
+generate_images.py
+#Test results file
+TestResults.xml
