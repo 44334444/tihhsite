@@ -1,8 +1,8 @@
 # GitHub repository configuration for tihoretsk-website
 
 [docs]
-Сайт: https://cawa8.github.io/tichorecksite/
-Репозиторий: https://github.com/cawa8/tichorecksite
+Сайт: https://44334444.github.io/tihhsite/
+Репозиторий: https://github.com/44334444/tihhsite/
 
 [features]
 ✓ История города с хронологией (1874-2025)
